@@ -58,7 +58,7 @@
   }
 </style>
 </head>
-<body>
+<body onclick="document.getElementById('bgMusic').play()">
 
 <h1>Happy Birthday Angel</h1>
 
@@ -77,10 +77,17 @@
 </script>
 
 <!-- Background music -->
-<audio autoplay loop>
-  <source src="music (1) (1).mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
+<audio id="bgMusic" loop>
+  <source src="music (1).mp3" type="audio/mpeg">
 </audio>
 
-</body>
-</html>
+<button onclick="playMusic()" 
+style="position:absolute; bottom:30px; padding:12px 20px; font-size:18px; border:none; border-radius:10px; background:#ff4d6d; color:white;">
+  Tap here Angel 💖🎵
+</button>
+
+<script>
+function playMusic() {
+  document.getElementById("bgMusic").play();
+}
+</script>
